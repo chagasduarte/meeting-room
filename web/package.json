@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "livekit-client": "^2.26.3",
-    "meeting-room-engine": "file:../meeting-room-engine",
+    "meeting-room-engine": "file:../engine",
     "phaser": "^4.2.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

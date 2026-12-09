@@ -1,30 +1,30 @@
 # meeting-room
 
-Front-end React da sala de reuniões virtual: mapa 2D com jogadores em tempo real (socket.io), voz e compartilhamento de tela por proximidade (LiveKit) e criador de avatar. O jogo roda no [`meeting-room-engine`](../meeting-room-engine) (Phaser); este app cuida da UI e dos adapters de rede e de mídia.
+Front-end React da sala de reuniões virtual: mapa 2D com jogadores em tempo real (socket.io), voz e compartilhamento de tela por proximidade (LiveKit) e criador de avatar. O jogo roda no [`engine`](../engine) (Phaser, pacote `meeting-room-engine`); este app cuida da UI e dos adapters de rede e de mídia.
 
 Substitui o front Angular (`SHRoom`), que fica como referência.
 
 ## Requisitos
 
 - Node.js e npm (desenvolvido e testado com Node 24)
-- O repositório [`meeting-room-engine`](../meeting-room-engine) clonado **ao lado** deste (`../meeting-room-engine`)
+- A pasta [`engine/`](../engine), neste mesmo repositório
 - O backend `SHRoom.Socket.IO` rodando (socket.io e emissão de token do LiveKit)
 
 ## Como rodar
 
 ```bash
 # 1. Construir o engine (o app consome o dist/ dele)
-cd ../meeting-room-engine
+cd engine
 npm install && npm run build
 
 # 2. Instalar e iniciar o front
-cd ../meeting-room
+cd ../web
 npm install
 cp .env.example .env.local   # ajuste se necessário
 npm run dev                  # http://localhost:5173
 ```
 
-> O `package.json` aponta para `"meeting-room-engine": "file:../meeting-room-engine"`, e o `npm install` cria um link para essa pasta. Ao mudar o engine, rode `npm run build` (ou `npm run dev`, em watch) nele.
+> O `package.json` aponta para `"meeting-room-engine": "file:../engine"`, e o `npm install` cria um link para essa pasta. Ao mudar o engine, rode `npm run build` (ou `npm run dev`, em watch) nele.
 
 ### Backend e CORS
 
