@@ -38,8 +38,7 @@ export class MainMap extends BaseMap {
                 2: 'window-tall',
                 4: 'wall-sand-banner',
                 7: 'wall-sand-depth',
-                8: 'wall-sand-banner',
-                10: 'window-tall'
+                8: 'wall-sand-banner'
             },
             doors: [
                 // Portal oeste extremo: Refeitório (cafeteria)
@@ -53,6 +52,8 @@ export class MainMap extends BaseMap {
                 { column: 7, texture: 'map-door', targetMap: 'bomberman', label: 'Bomberman' },
                 // Portal leste: Lado de Fora
                 { column: 9, texture: 'map-door', targetMap: 'Out', label: 'Lado de Fora' },
+                // Portal exclusivo do front React: Terras Mortas (undead)
+                { column: 10, texture: 'map-door', targetMap: 'undead', label: 'Terras Mortas' },
                 // Portal leste: Campo de Futebol
                 { column: 11, texture: 'map-door', targetMap: 'football', label: 'Futebol' },
                 // Portal lateral leste: Sala de Reunião (meeting)

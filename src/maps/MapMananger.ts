@@ -10,6 +10,7 @@ import { CafeteriaMap } from './rooms/CafeteriaMap';
 import { FootballMap } from './rooms/FootballMap';
 import { ChessMap } from './rooms/ChessMap';
 import { BombermanMap } from './rooms/BombermanMap';
+import { UndeadMap } from './rooms/UndeadMap';
 
 interface Transition {
     mapId: string;
@@ -28,7 +29,8 @@ export const ROOM_NAMES: Record<string, string> = {
     bomberman: 'Sala de Bomberman',
     xadrez: 'Sala de Xadrez',
     out: 'Lado de Fora',
-    Out: 'Lado de Fora'
+    Out: 'Lado de Fora',
+    undead: 'Terras Mortas'
 };
 
 export class MapManager {
@@ -102,6 +104,7 @@ export class MapManager {
             case 'xadrez': candidate = new ChessMap(this.scene, this.assetLoader); break;
             case 'out':
             case 'Out': candidate = new OutMap(this.scene, this.assetLoader); break;
+            case 'undead': candidate = new UndeadMap(this.scene, this.assetLoader); break;
             default: throw new Error(`Mapa ${mapId} não encontrado.`);
         }
         this.pendingMap = candidate;
