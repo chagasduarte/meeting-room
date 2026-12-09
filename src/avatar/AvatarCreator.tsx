@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { AnimationState, BodyPartKey, CharacterCatalog, GenderKey } from '../catalog';
+import type { AnimationState, CharacterCatalog, GenderKey } from '../catalog';
 import { useStore } from '../hooks/useStore';
 import { useServices } from '../components/ServicesContext';
 import {
-  buildConfig, buildJoinRequest, configurableLayers, formatLayerName, randomize, reconcileSelection, selectOption, withAnimation,
+  buildConfig, buildJoinRequest, changeType, colorOptions, configurableLayers, currentType, formatLayerName, randomize,
+  reconcileSelection, selectOption, typeOptions, withAnimation,
 } from './avatarModel';
 import type { Selection } from './avatarModel';
 import { useAvatarPreview } from './useAvatarPreview';
@@ -59,12 +60,8 @@ export function AvatarCreator() {
     if (catalog) setSelection(previous => selectOption(catalog, gender, previous, layer, optionId, animation));
   }
 
-  function step(layer: string, delta: number) {
-    if (!catalog) return;
-    const options = catalog.getGender(gender).getPart(layer as BodyPartKey).getAll();
-    if (options.length <= 1) return;
-    const index = options.findIndex(o => o.id === selection.options[layer]);
-    pick(layer, options[(index + delta + options.length) % options.length]!.id);
+  function pickType(layer: string, type: string) {
+    if (catalog) setSelection(previous => changeType(catalog, gender, previous, layer, type, animation));
   }
 
   function toggleWalk() {
@@ -141,33 +138,44 @@ export function AvatarCreator() {
               </div>
 
               {configurableLayers(catalog, gender).map(layer => {
-                const options = catalog.getGender(gender).getPart(layer).getAll();
-                const current = options.findIndex(o => o.id === selection.options[layer]);
+                const selectedId = selection.options[layer];
+                const types = typeOptions(catalog, gender, layer);
+                const type = currentType(catalog, gender, layer, selectedId);
+                const colors = colorOptions(catalog, gender, layer, type);
+                const selectedColor = colors.find(c => c.id === selectedId);
+                const typeName = types.find(t => t.value === type)?.label;
                 return (
                   <div className="layer-item" key={layer}>
                     <div className="layer-header">
-                      <div className="layer-name">
-                        <span className="layer-title">{formatLayerName(layer)}</span>
-                        <span className="selected-label">{options[current]?.label ?? 'Nenhum'}</span>
-                      </div>
-                      {options.length > 1 && (
-                        <div className="stepper">
-                          <button type="button" className="btn-arrow" aria-label="Opção anterior" onClick={() => step(layer, -1)}>◀</button>
-                          <span className="stepper-counter">{current + 1}/{options.length}</span>
-                          <button type="button" className="btn-arrow" aria-label="Próxima opção" onClick={() => step(layer, 1)}>▶</button>
+                      <span className="layer-title">{formatLayerName(layer)}</span>
+                      <span className="selected-label">{[typeName, selectedColor?.label].filter(Boolean).join(' · ') || 'Nenhum'}</span>
+                    </div>
+                    <div className="layer-controls">
+                      {types.length > 1 && (
+                        <label className="type-field">
+                          <span>Tipo</span>
+                          <select value={type} onChange={e => pickType(layer, e.target.value)} aria-label={`Tipo de ${formatLayerName(layer)}`}>
+                            {types.map(t => <option key={t.value} value={t.value}>{t.label}</option>)}
+                          </select>
+                        </label>
+                      )}
+                      {colors.length > 1 && (
+                        <div className="color-field">
+                          <span>Cor</span>
+                          <div className="swatches" role="radiogroup" aria-label={`Cor de ${formatLayerName(layer)}`}>
+                            {colors.map(color => (
+                              <button type="button" key={color.id} role="radio" aria-checked={selectedId === color.id}
+                                aria-label={color.label} title={color.label}
+                                className={`swatch ${selectedId === color.id ? 'active' : ''}`}
+                                style={color.hex ? { background: color.hex } : undefined}
+                                onClick={() => pick(layer, color.id)}>
+                                {!color.hex && color.label.slice(0, 2)}
+                              </button>
+                            ))}
+                          </div>
                         </div>
                       )}
                     </div>
-                    {options.length > 1 && (
-                      <div className="option-buttons-container">
-                        {options.map(option => (
-                          <button type="button" key={option.id} className={`btn-option ${selection.options[layer] === option.id ? 'active' : ''}`}
-                            aria-pressed={selection.options[layer] === option.id} onClick={() => pick(layer, option.id)}>
-                            {option.label}
-                          </button>
-                        ))}
-                      </div>
-                    )}
                   </div>
                 );
               })}

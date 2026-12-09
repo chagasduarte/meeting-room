@@ -117,3 +117,55 @@ describe('AvatarStore', () => {
     expect(media.setLocalMetadata).toHaveBeenCalledTimes(1);
   });
 });
+
+import { changeType, colorKey, colorOptions, currentType, typeOptions } from '../src/avatar/avatarModel';
+
+describe('tipo + cor', () => {
+  it('lista os tipos do cabelo em português, na ordem do catálogo', () => {
+    expect(typeOptions(catalog, 'male', 'hair').map(t => t.label)).toEqual(['Dreadlocks', 'Idol', 'Longo']);
+    expect(typeOptions(catalog, 'male', 'feet').map(t => t.value)).toEqual(['boots', 'socks', 'shoes']);
+  });
+
+  it('extrai a cor do id do catálogo', () => {
+    expect(colorKey({ id: 'dreadlocks_black', subtype: 'dreadlocks' })).toBe('black');
+    expect(colorKey({ id: 'light', subtype: null })).toBe('light');
+  });
+
+  it('todas as cores do catálogo têm nome e amostra conhecidos', () => {
+    for (const gender of ['male', 'female'] as const) {
+      for (const layer of configurableLayers(catalog, gender)) {
+        for (const type of typeOptions(catalog, gender, layer)) {
+          for (const color of colorOptions(catalog, gender, layer, type.value)) expect(color.hex, `${gender}/${layer}/${color.id}`).not.toBeNull();
+        }
+      }
+    }
+  });
+
+  it('cada cor pertence ao tipo e cobre todas as opções da camada', () => {
+    const all = catalog.getGender('male').getPart('hair').getAll().length;
+    const total = typeOptions(catalog, 'male', 'hair').reduce((n, t) => n + colorOptions(catalog, 'male', 'hair', t.value).length, 0);
+    expect(total).toBe(all);
+  });
+
+  it('trocar o tipo mantém a cor quando existe no novo tipo', () => {
+    let selection = reconcileSelection(catalog, 'male', {}, 'idle');
+    selection = selectOption(catalog, 'male', selection, 'hair', 'dreadlocks_blue', 'idle');
+    const next = changeType(catalog, 'male', selection, 'hair', 'idol', 'idle');
+    expect(next.options['hair']).toBe('idol_blue');
+    expect(currentType(catalog, 'male', 'hair', next.options['hair'])).toBe('idol');
+    expect(next.paths['hair']).toContain('idol');
+  });
+
+  it('trocar o tipo cai na primeira cor quando a cor não existe lá', () => {
+    let selection = reconcileSelection(catalog, 'female', {}, 'idle');
+    // "navy" não existe em todos os tipos de cabelo; procura um par sem cor em comum
+    const colorsOf = (t: string) => colorOptions(catalog, 'female', 'hair', t).map(c => c.color);
+    const types = typeOptions(catalog, 'female', 'hair').map(t => t.value);
+    const from = types.find(a => types.some(b => colorsOf(a).some(c => !colorsOf(b).includes(c))))!;
+    const to = types.find(b => colorsOf(from).some(c => !colorsOf(b).includes(c)))!;
+    const lonely = colorsOf(from).find(c => !colorsOf(to).includes(c))!;
+    selection = selectOption(catalog, 'female', selection, 'hair', `${from}_${lonely}`, 'idle');
+    const next = changeType(catalog, 'female', selection, 'hair', to, 'idle');
+    expect(next.options['hair']).toBe(colorOptions(catalog, 'female', 'hair', to)[0]!.id);
+  });
+});

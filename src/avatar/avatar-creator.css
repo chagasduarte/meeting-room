@@ -194,13 +194,6 @@
   gap: 10px;
 }
 
-.layer-name {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  min-width: 0;
-}
-
 .selected-label {
   font-size: 12px;
   color: #a5b4fc;
@@ -209,60 +202,7 @@
   text-overflow: ellipsis;
 }
 
-.stepper {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-shrink: 0;
-}
 
-.btn-arrow {
-  background: #374151;
-  color: white;
-  border: none;
-  width: 28px;
-  height: 28px;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 12px;
-  transition: background 0.15s;
-}
-
-.btn-arrow:hover { background: #4f46e5; }
-
-.stepper-counter {
-  min-width: 34px;
-  text-align: center;
-  font-size: 12px;
-  color: #9ca3af;
-  font-variant-numeric: tabular-nums;
-}
-
-.option-buttons-container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.btn-option {
-  background: #374151;
-  color: #d1d5db;
-  border: 1px solid transparent;
-  padding: 4px 10px;
-  border-radius: 4px;
-  font-size: 12px;
-  cursor: pointer;
-  transition: all 0.15s;
-}
-
-.btn-option:hover { background: #4b5563; color: #fff; }
-
-.btn-option.active {
-  background: #4f46e5;
-  color: #fff;
-  border-color: #818cf8;
-  font-weight: 600;
-}
 
 .enter-section {
   display: flex;
@@ -329,4 +269,63 @@
   .creator-body { grid-template-columns: 1fr; }
   .preview-panel { position: static; }
   .customizer-controls { max-height: none; overflow: visible; padding-right: 0; }
+}
+
+/* Tipo (select) + cor (amostras) */
+.layer-header { align-items: baseline; }
+
+.layer-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 18px;
+}
+
+.type-field,
+.color-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.type-field select {
+  min-width: 150px;
+  background: #374151;
+  color: #e5e7eb;
+  border: 1px solid #4b5563;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.type-field select:focus-visible { outline: 2px solid #6366f1; outline-offset: 1px; }
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.swatch {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid #4b5563;
+  cursor: pointer;
+  font-size: 9px;
+  color: #fff;
+  transition: transform 0.12s, border-color 0.12s;
+}
+
+.swatch:hover { transform: scale(1.15); }
+.swatch:focus-visible { outline: 2px solid #a5b4fc; outline-offset: 2px; }
+
+.swatch.active {
+  border-color: #fff;
+  box-shadow: 0 0 0 2px #6366f1;
+  transform: scale(1.1);
 }

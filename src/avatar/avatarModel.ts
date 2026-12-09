@@ -132,3 +132,85 @@ export function buildJoinRequest(name: string, config: AvatarConfig): JoinReques
     },
   };
 }
+
+// ---- Tipo + cor por camada ----
+
+export interface TypeOption { value: string; label: string }
+export interface ColorOption { id: string; color: string; label: string; hex: string | null }
+
+const TYPE_LABELS: Record<string, string> = {
+  dreadlocks: 'Dreadlocks', idol: 'Idol', long: 'Longo',
+  shortsleeve: 'Manga curta', tshirt: 'Camiseta', shirts: 'Camisa', cardigan: 'Cardigã',
+  pants: 'Calça', skirt: 'Saia',
+  boots: 'Botas', socks: 'Meias', shoes: 'Sapatos',
+};
+
+const COLORS: Record<string, { label: string; hex: string }> = {
+  black: { label: 'Preto', hex: '#1f2937' },
+  white: { label: 'Branco', hex: '#f9fafb' },
+  gray: { label: 'Cinza', hex: '#9ca3af' },
+  bluegray: { label: 'Azul-acinzentado', hex: '#6b8aa6' },
+  blonde: { label: 'Loiro', hex: '#e6c35c' },
+  yellow: { label: 'Amarelo', hex: '#facc15' },
+  orange: { label: 'Laranja', hex: '#f97316' },
+  red: { label: 'Vermelho', hex: '#ef4444' },
+  pink: { label: 'Rosa', hex: '#f472b6' },
+  purple: { label: 'Roxo', hex: '#8b5cf6' },
+  blue: { label: 'Azul', hex: '#3b82f6' },
+  navy: { label: 'Azul-marinho', hex: '#1e3a8a' },
+  sky: { label: 'Azul-claro', hex: '#7dd3fc' },
+  teal: { label: 'Verde-água', hex: '#14b8a6' },
+  green: { label: 'Verde', hex: '#22a05a' },
+  brown: { label: 'Marrom', hex: '#8b5a2b' },
+};
+
+interface AssetLike { id: string; label: string; subtype: string | null; subtypeLabel: string | null }
+
+/** O catálogo guarda a cor no fim do id ("dreadlocks_black" → "black"). */
+export function colorKey(asset: Pick<AssetLike, 'id' | 'subtype'>): string {
+  const prefix = asset.subtype ? `${asset.subtype}_` : '';
+  return prefix && asset.id.startsWith(prefix) ? asset.id.slice(prefix.length) : asset.id;
+}
+
+export function typeLabel(subtype: string, catalogLabel?: string | null): string {
+  return TYPE_LABELS[subtype] ?? catalogLabel ?? (subtype ? subtype.charAt(0).toUpperCase() + subtype.slice(1) : 'Padrão');
+}
+
+function assetsOf(catalog: CharacterCatalog, gender: GenderKey, layer: string): AssetLike[] {
+  return catalog.getGender(gender).getPart(layer as BodyPartKey).getAll();
+}
+
+/** Tipos disponíveis na camada, na ordem do catálogo. Itens sem subtipo formam um tipo vazio (''). */
+export function typeOptions(catalog: CharacterCatalog, gender: GenderKey, layer: string): TypeOption[] {
+  const seen = new Map<string, TypeOption>();
+  for (const asset of assetsOf(catalog, gender, layer)) {
+    const value = asset.subtype ?? '';
+    if (!seen.has(value)) seen.set(value, { value, label: typeLabel(value, asset.subtypeLabel) });
+  }
+  return [...seen.values()];
+}
+
+export function currentType(catalog: CharacterCatalog, gender: GenderKey, layer: string, selectedId: string | undefined): string {
+  return assetsOf(catalog, gender, layer).find(a => a.id === selectedId)?.subtype ?? '';
+}
+
+export function colorOptions(catalog: CharacterCatalog, gender: GenderKey, layer: string, type: string): ColorOption[] {
+  return assetsOf(catalog, gender, layer)
+    .filter(asset => (asset.subtype ?? '') === type)
+    .map(asset => {
+      const color = colorKey(asset);
+      const known = COLORS[color];
+      return { id: asset.id, color, label: known?.label ?? asset.label, hex: known?.hex ?? null };
+    });
+}
+
+/** Troca o tipo mantendo a cor atual quando o novo tipo a oferece; senão usa a primeira. */
+export function changeType(
+  catalog: CharacterCatalog, gender: GenderKey, selection: Selection, layer: string, type: string, animation: AnimationState,
+): Selection {
+  const current = assetsOf(catalog, gender, layer).find(a => a.id === selection.options[layer]);
+  const candidates = colorOptions(catalog, gender, layer, type);
+  const keep = current ? candidates.find(c => c.color === colorKey(current)) : undefined;
+  const target = keep ?? candidates[0];
+  return target ? selectOption(catalog, gender, selection, layer, target.id, animation) : selection;
+}
