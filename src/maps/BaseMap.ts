@@ -143,11 +143,14 @@ export abstract class BaseMap {
 
         // Legendas das portas; portas vizinhas alternam a altura para os textos não se sobreporem.
         let previousLabelCol = -2;
+        let previousStaggered = false;
         [...doorsByCol.values()].sort((a, b) => a.column - b.column).forEach(door => {
             if (!door.label) return;
-            const stagger = door.column - previousLabelCol === 1 ? 20 : 0;
-            this.addDoorLabel(door.label, door.column * this.tileSize + this.tileSize / 2, this.wallHeight + 14 + stagger);
+            // Em sequência de portas vizinhas, as legendas alternam entre duas alturas.
+            const staggered = door.column - previousLabelCol === 1 && !previousStaggered;
+            this.addDoorLabel(door.label, door.column * this.tileSize + this.tileSize / 2, this.wallHeight + 14 + (staggered ? 20 : 0));
             previousLabelCol = door.column;
+            previousStaggered = staggered;
         });
 
         // 2. Colisão física sólida na parede norte:
