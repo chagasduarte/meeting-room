@@ -1,0 +1,1737 @@
+{
+  "female": {
+    "base": [
+      {
+        "id": "light",
+        "label": "Light",
+        "file": "light.png",
+        "subtype": null,
+        "subtypeLabel": null,
+        "path": "assets/characters/female/idle/base/light.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/base/light.png",
+          "walk": "assets/characters/female/walk/base/light.png",
+          "run": "assets/characters/female/run/base/light.png"
+        }
+      }
+    ],
+    "head": [
+      {
+        "id": "light",
+        "label": "Light",
+        "file": "light.png",
+        "subtype": null,
+        "subtypeLabel": null,
+        "path": "assets/characters/female/idle/head/light.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/head/light.png",
+          "walk": "assets/characters/female/walk/head/light.png",
+          "run": "assets/characters/female/run/head/light.png"
+        }
+      }
+    ],
+    "eyes": [
+      {
+        "id": "light",
+        "label": "Light",
+        "file": "light.png",
+        "subtype": null,
+        "subtypeLabel": null,
+        "path": "assets/characters/female/idle/eyes/light.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/eyes/light.png",
+          "walk": "assets/characters/female/walk/eyes/light.png",
+          "run": "assets/characters/female/run/eyes/light.png"
+        }
+      }
+    ],
+    "hair": [
+      {
+        "id": "dreadlocks_black",
+        "label": "Black (Dreadlocks)",
+        "file": "black.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/female/idle/hair/dreadlocks/black.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/dreadlocks/black.png",
+          "walk": "assets/characters/female/walk/hair/dreadlocks/black.png",
+          "run": "assets/characters/female/run/hair/dreadlocks/black.png"
+        }
+      },
+      {
+        "id": "idol_black",
+        "label": "Black (Idol)",
+        "file": "black.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/female/idle/hair/idol/black.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/idol/black.png",
+          "walk": "assets/characters/female/walk/hair/idol/black.png",
+          "run": "assets/characters/female/run/hair/idol/black.png"
+        }
+      },
+      {
+        "id": "long_black",
+        "label": "Black (Long)",
+        "file": "black.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/female/idle/hair/long/black.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/long/black.png",
+          "walk": "assets/characters/female/walk/hair/long/black.png",
+          "run": "assets/characters/female/run/hair/long/black.png"
+        }
+      },
+      {
+        "id": "dreadlocks_blonde",
+        "label": "Blonde (Dreadlocks)",
+        "file": "blonde.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/female/idle/hair/dreadlocks/blonde.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/dreadlocks/blonde.png",
+          "walk": "assets/characters/female/walk/hair/dreadlocks/blonde.png",
+          "run": "assets/characters/female/run/hair/dreadlocks/blonde.png"
+        }
+      },
+      {
+        "id": "idol_blonde",
+        "label": "Blonde (Idol)",
+        "file": "blonde.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/female/idle/hair/idol/blonde.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/idol/blonde.png",
+          "walk": "assets/characters/female/walk/hair/idol/blonde.png",
+          "run": "assets/characters/female/run/hair/idol/blonde.png"
+        }
+      },
+      {
+        "id": "long_blonde",
+        "label": "Blonde (Long)",
+        "file": "blonde.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/female/idle/hair/long/blonde.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/long/blonde.png",
+          "walk": "assets/characters/female/walk/hair/long/blonde.png",
+          "run": "assets/characters/female/run/hair/long/blonde.png"
+        }
+      },
+      {
+        "id": "dreadlocks_blue",
+        "label": "Blue (Dreadlocks)",
+        "file": "blue.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/female/idle/hair/dreadlocks/blue.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/dreadlocks/blue.png",
+          "walk": "assets/characters/female/walk/hair/dreadlocks/blue.png",
+          "run": "assets/characters/female/run/hair/dreadlocks/blue.png"
+        }
+      },
+      {
+        "id": "idol_blue",
+        "label": "Blue (Idol)",
+        "file": "blue.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/female/idle/hair/idol/blue.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/idol/blue.png",
+          "walk": "assets/characters/female/walk/hair/idol/blue.png",
+          "run": "assets/characters/female/run/hair/idol/blue.png"
+        }
+      },
+      {
+        "id": "long_blue",
+        "label": "Blue (Long)",
+        "file": "blue.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/female/idle/hair/long/blue.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/long/blue.png",
+          "walk": "assets/characters/female/walk/hair/long/blue.png",
+          "run": "assets/characters/female/run/hair/long/blue.png"
+        }
+      },
+      {
+        "id": "dreadlocks_brown",
+        "label": "Brown (Dreadlocks)",
+        "file": "brown.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/female/idle/hair/dreadlocks/brown.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/dreadlocks/brown.png",
+          "walk": "assets/characters/female/walk/hair/dreadlocks/brown.png",
+          "run": "assets/characters/female/run/hair/dreadlocks/brown.png"
+        }
+      },
+      {
+        "id": "idol_brown",
+        "label": "Brown (Idol)",
+        "file": "brown.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/female/idle/hair/idol/brown.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/idol/brown.png",
+          "walk": "assets/characters/female/walk/hair/idol/brown.png",
+          "run": "assets/characters/female/run/hair/idol/brown.png"
+        }
+      },
+      {
+        "id": "long_brown",
+        "label": "Brown (Long)",
+        "file": "brown.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/female/idle/hair/long/brown.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/long/brown.png",
+          "walk": "assets/characters/female/walk/hair/long/brown.png",
+          "run": "assets/characters/female/run/hair/long/brown.png"
+        }
+      },
+      {
+        "id": "dreadlocks_green",
+        "label": "Green (Dreadlocks)",
+        "file": "green.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/female/idle/hair/dreadlocks/green.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/dreadlocks/green.png",
+          "walk": "assets/characters/female/walk/hair/dreadlocks/green.png",
+          "run": "assets/characters/female/run/hair/dreadlocks/green.png"
+        }
+      },
+      {
+        "id": "idol_green",
+        "label": "Green (Idol)",
+        "file": "green.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/female/idle/hair/idol/green.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/idol/green.png",
+          "walk": "assets/characters/female/walk/hair/idol/green.png",
+          "run": "assets/characters/female/run/hair/idol/green.png"
+        }
+      },
+      {
+        "id": "long_green",
+        "label": "Green (Long)",
+        "file": "green.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/female/idle/hair/long/green.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/long/green.png",
+          "walk": "assets/characters/female/walk/hair/long/green.png",
+          "run": "assets/characters/female/run/hair/long/green.png"
+        }
+      },
+      {
+        "id": "dreadlocks_navy",
+        "label": "Navy (Dreadlocks)",
+        "file": "navy.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/female/idle/hair/dreadlocks/navy.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/dreadlocks/navy.png",
+          "walk": "assets/characters/female/walk/hair/dreadlocks/navy.png",
+          "run": "assets/characters/female/run/hair/dreadlocks/navy.png"
+        }
+      },
+      {
+        "id": "long_orange",
+        "label": "Orange (Long)",
+        "file": "orange.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/female/idle/hair/long/orange.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/long/orange.png",
+          "walk": "assets/characters/female/walk/hair/long/orange.png",
+          "run": "assets/characters/female/run/hair/long/orange.png"
+        }
+      },
+      {
+        "id": "dreadlocks_pink",
+        "label": "Pink (Dreadlocks)",
+        "file": "pink.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/female/idle/hair/dreadlocks/pink.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/dreadlocks/pink.png",
+          "walk": "assets/characters/female/walk/hair/dreadlocks/pink.png",
+          "run": "assets/characters/female/run/hair/dreadlocks/pink.png"
+        }
+      },
+      {
+        "id": "idol_pink",
+        "label": "Pink (Idol)",
+        "file": "pink.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/female/idle/hair/idol/pink.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/idol/pink.png",
+          "walk": "assets/characters/female/walk/hair/idol/pink.png",
+          "run": "assets/characters/female/run/hair/idol/pink.png"
+        }
+      },
+      {
+        "id": "long_pink",
+        "label": "Pink (Long)",
+        "file": "pink.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/female/idle/hair/long/pink.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/long/pink.png",
+          "walk": "assets/characters/female/walk/hair/long/pink.png",
+          "run": "assets/characters/female/run/hair/long/pink.png"
+        }
+      },
+      {
+        "id": "dreadlocks_purple",
+        "label": "Purple (Dreadlocks)",
+        "file": "purple.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/female/idle/hair/dreadlocks/purple.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/dreadlocks/purple.png",
+          "walk": "assets/characters/female/walk/hair/dreadlocks/purple.png",
+          "run": "assets/characters/female/run/hair/dreadlocks/purple.png"
+        }
+      },
+      {
+        "id": "idol_purple",
+        "label": "Purple (Idol)",
+        "file": "purple.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/female/idle/hair/idol/purple.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/idol/purple.png",
+          "walk": "assets/characters/female/walk/hair/idol/purple.png",
+          "run": "assets/characters/female/run/hair/idol/purple.png"
+        }
+      },
+      {
+        "id": "long_purple",
+        "label": "Purple (Long)",
+        "file": "purple.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/female/idle/hair/long/purple.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/long/purple.png",
+          "walk": "assets/characters/female/walk/hair/long/purple.png",
+          "run": "assets/characters/female/run/hair/long/purple.png"
+        }
+      },
+      {
+        "id": "dreadlocks_red",
+        "label": "Red (Dreadlocks)",
+        "file": "red.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/female/idle/hair/dreadlocks/red.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/dreadlocks/red.png",
+          "walk": "assets/characters/female/walk/hair/dreadlocks/red.png",
+          "run": "assets/characters/female/run/hair/dreadlocks/red.png"
+        }
+      },
+      {
+        "id": "long_red",
+        "label": "Red (Long)",
+        "file": "red.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/female/idle/hair/long/red.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/long/red.png",
+          "walk": "assets/characters/female/walk/hair/long/red.png",
+          "run": "assets/characters/female/run/hair/long/red.png"
+        }
+      },
+      {
+        "id": "dreadlocks_white",
+        "label": "White (Dreadlocks)",
+        "file": "white.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/female/idle/hair/dreadlocks/white.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/dreadlocks/white.png",
+          "walk": "assets/characters/female/walk/hair/dreadlocks/white.png",
+          "run": "assets/characters/female/run/hair/dreadlocks/white.png"
+        }
+      },
+      {
+        "id": "idol_white",
+        "label": "White (Idol)",
+        "file": "white.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/female/idle/hair/idol/white.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/idol/white.png",
+          "walk": "assets/characters/female/walk/hair/idol/white.png",
+          "run": "assets/characters/female/run/hair/idol/white.png"
+        }
+      },
+      {
+        "id": "long_white",
+        "label": "White (Long)",
+        "file": "white.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/female/idle/hair/long/white.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/hair/long/white.png",
+          "walk": "assets/characters/female/walk/hair/long/white.png",
+          "run": "assets/characters/female/run/hair/long/white.png"
+        }
+      }
+    ],
+    "torso": [
+      {
+        "id": "cardigan_black",
+        "label": "Black (Cardigan)",
+        "file": "black.png",
+        "subtype": "cardigan",
+        "subtypeLabel": "Cardigan",
+        "path": "assets/characters/female/idle/torso/cardigan/black.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/cardigan/black.png",
+          "walk": "assets/characters/female/walk/torso/cardigan/black.png",
+          "run": "assets/characters/female/run/torso/cardigan/black.png"
+        }
+      },
+      {
+        "id": "shirts_black",
+        "label": "Black (Shirts)",
+        "file": "black.png",
+        "subtype": "shirts",
+        "subtypeLabel": "Shirts",
+        "path": "assets/characters/female/walk/torso/shirts/black.png",
+        "paths": {
+          "walk": "assets/characters/female/walk/torso/shirts/black.png",
+          "run": "assets/characters/female/run/torso/shirts/black.png",
+          "idle": "assets/characters/female/walk/torso/shirts/black.png"
+        }
+      },
+      {
+        "id": "tshirt_black",
+        "label": "Black (Tshirt)",
+        "file": "black.png",
+        "subtype": "tshirt",
+        "subtypeLabel": "Tshirt",
+        "path": "assets/characters/female/idle/torso/tshirt/black.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/tshirt/black.png",
+          "walk": "assets/characters/female/walk/torso/tshirt/black.png",
+          "run": "assets/characters/female/run/torso/tshirt/black.png"
+        }
+      },
+      {
+        "id": "cardigan_blue",
+        "label": "Blue (Cardigan)",
+        "file": "blue.png",
+        "subtype": "cardigan",
+        "subtypeLabel": "Cardigan",
+        "path": "assets/characters/female/idle/torso/cardigan/blue.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/cardigan/blue.png",
+          "walk": "assets/characters/female/walk/torso/cardigan/blue.png",
+          "run": "assets/characters/female/run/torso/cardigan/blue.png"
+        }
+      },
+      {
+        "id": "tshirt_blue",
+        "label": "Blue (Tshirt)",
+        "file": "blue.png",
+        "subtype": "tshirt",
+        "subtypeLabel": "Tshirt",
+        "path": "assets/characters/female/idle/torso/tshirt/blue.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/tshirt/blue.png",
+          "walk": "assets/characters/female/walk/torso/tshirt/blue.png",
+          "run": "assets/characters/female/run/torso/tshirt/blue.png"
+        }
+      },
+      {
+        "id": "cardigan_green",
+        "label": "Green (Cardigan)",
+        "file": "green.png",
+        "subtype": "cardigan",
+        "subtypeLabel": "Cardigan",
+        "path": "assets/characters/female/idle/torso/cardigan/green.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/cardigan/green.png",
+          "walk": "assets/characters/female/walk/torso/cardigan/green.png",
+          "run": "assets/characters/female/run/torso/cardigan/green.png"
+        }
+      },
+      {
+        "id": "tshirt_green",
+        "label": "Green (Tshirt)",
+        "file": "green.png",
+        "subtype": "tshirt",
+        "subtypeLabel": "Tshirt",
+        "path": "assets/characters/female/idle/torso/tshirt/green.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/tshirt/green.png",
+          "walk": "assets/characters/female/walk/torso/tshirt/green.png",
+          "run": "assets/characters/female/run/torso/tshirt/green.png"
+        }
+      },
+      {
+        "id": "cardigan_orange",
+        "label": "Orange (Cardigan)",
+        "file": "orange.png",
+        "subtype": "cardigan",
+        "subtypeLabel": "Cardigan",
+        "path": "assets/characters/female/idle/torso/cardigan/orange.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/cardigan/orange.png",
+          "walk": "assets/characters/female/walk/torso/cardigan/orange.png",
+          "run": "assets/characters/female/run/torso/cardigan/orange.png"
+        }
+      },
+      {
+        "id": "tshirt_orange",
+        "label": "Orange (Tshirt)",
+        "file": "orange.png",
+        "subtype": "tshirt",
+        "subtypeLabel": "Tshirt",
+        "path": "assets/characters/female/idle/torso/tshirt/orange.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/tshirt/orange.png",
+          "walk": "assets/characters/female/walk/torso/tshirt/orange.png",
+          "run": "assets/characters/female/run/torso/tshirt/orange.png"
+        }
+      },
+      {
+        "id": "cardigan_pink",
+        "label": "Pink (Cardigan)",
+        "file": "pink.png",
+        "subtype": "cardigan",
+        "subtypeLabel": "Cardigan",
+        "path": "assets/characters/female/idle/torso/cardigan/pink.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/cardigan/pink.png",
+          "walk": "assets/characters/female/walk/torso/cardigan/pink.png",
+          "run": "assets/characters/female/run/torso/cardigan/pink.png"
+        }
+      },
+      {
+        "id": "tshirt_pink",
+        "label": "Pink (Tshirt)",
+        "file": "pink.png",
+        "subtype": "tshirt",
+        "subtypeLabel": "Tshirt",
+        "path": "assets/characters/female/idle/torso/tshirt/pink.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/tshirt/pink.png",
+          "walk": "assets/characters/female/walk/torso/tshirt/pink.png",
+          "run": "assets/characters/female/run/torso/tshirt/pink.png"
+        }
+      },
+      {
+        "id": "cardigan_purple",
+        "label": "Purple (Cardigan)",
+        "file": "purple.png",
+        "subtype": "cardigan",
+        "subtypeLabel": "Cardigan",
+        "path": "assets/characters/female/idle/torso/cardigan/purple.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/cardigan/purple.png",
+          "walk": "assets/characters/female/walk/torso/cardigan/purple.png",
+          "run": "assets/characters/female/run/torso/cardigan/purple.png"
+        }
+      },
+      {
+        "id": "tshirt_purple",
+        "label": "Purple (Tshirt)",
+        "file": "purple.png",
+        "subtype": "tshirt",
+        "subtypeLabel": "Tshirt",
+        "path": "assets/characters/female/idle/torso/tshirt/purple.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/tshirt/purple.png",
+          "walk": "assets/characters/female/walk/torso/tshirt/purple.png",
+          "run": "assets/characters/female/run/torso/tshirt/purple.png"
+        }
+      },
+      {
+        "id": "cardigan_red",
+        "label": "Red (Cardigan)",
+        "file": "red.png",
+        "subtype": "cardigan",
+        "subtypeLabel": "Cardigan",
+        "path": "assets/characters/female/idle/torso/cardigan/red.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/cardigan/red.png",
+          "walk": "assets/characters/female/walk/torso/cardigan/red.png",
+          "run": "assets/characters/female/run/torso/cardigan/red.png"
+        }
+      },
+      {
+        "id": "tshirt_red",
+        "label": "Red (Tshirt)",
+        "file": "red.png",
+        "subtype": "tshirt",
+        "subtypeLabel": "Tshirt",
+        "path": "assets/characters/female/idle/torso/tshirt/red.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/tshirt/red.png",
+          "walk": "assets/characters/female/walk/torso/tshirt/red.png",
+          "run": "assets/characters/female/run/torso/tshirt/red.png"
+        }
+      },
+      {
+        "id": "cardigan_sky",
+        "label": "Sky (Cardigan)",
+        "file": "sky.png",
+        "subtype": "cardigan",
+        "subtypeLabel": "Cardigan",
+        "path": "assets/characters/female/idle/torso/cardigan/sky.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/cardigan/sky.png",
+          "walk": "assets/characters/female/walk/torso/cardigan/sky.png",
+          "run": "assets/characters/female/run/torso/cardigan/sky.png"
+        }
+      },
+      {
+        "id": "cardigan_white",
+        "label": "White (Cardigan)",
+        "file": "white.png",
+        "subtype": "cardigan",
+        "subtypeLabel": "Cardigan",
+        "path": "assets/characters/female/idle/torso/cardigan/white.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/cardigan/white.png",
+          "walk": "assets/characters/female/walk/torso/cardigan/white.png",
+          "run": "assets/characters/female/run/torso/cardigan/white.png"
+        }
+      },
+      {
+        "id": "tshirt_white",
+        "label": "White (Tshirt)",
+        "file": "white.png",
+        "subtype": "tshirt",
+        "subtypeLabel": "Tshirt",
+        "path": "assets/characters/female/idle/torso/tshirt/white.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/tshirt/white.png",
+          "walk": "assets/characters/female/walk/torso/tshirt/white.png",
+          "run": "assets/characters/female/run/torso/tshirt/white.png"
+        }
+      },
+      {
+        "id": "cardigan_yellow",
+        "label": "Yellow (Cardigan)",
+        "file": "yellow.png",
+        "subtype": "cardigan",
+        "subtypeLabel": "Cardigan",
+        "path": "assets/characters/female/idle/torso/cardigan/yellow.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/cardigan/yellow.png",
+          "walk": "assets/characters/female/walk/torso/cardigan/yellow.png",
+          "run": "assets/characters/female/run/torso/cardigan/yellow.png"
+        }
+      },
+      {
+        "id": "tshirt_yellow",
+        "label": "Yellow (Tshirt)",
+        "file": "yellow.png",
+        "subtype": "tshirt",
+        "subtypeLabel": "Tshirt",
+        "path": "assets/characters/female/idle/torso/tshirt/yellow.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/torso/tshirt/yellow.png",
+          "walk": "assets/characters/female/walk/torso/tshirt/yellow.png",
+          "run": "assets/characters/female/run/torso/tshirt/yellow.png"
+        }
+      }
+    ],
+    "legs": [
+      {
+        "id": "skirt_brown",
+        "label": "Brown (Skirt)",
+        "file": "brown.png",
+        "subtype": "skirt",
+        "subtypeLabel": "Skirt",
+        "path": "assets/characters/female/idle/legs/skirt/brown.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/legs/skirt/brown.png",
+          "walk": "assets/characters/female/walk/legs/skirt/brown.png",
+          "run": "assets/characters/female/idle/legs/skirt/brown.png"
+        }
+      },
+      {
+        "id": "skirt_gray",
+        "label": "Gray (Skirt)",
+        "file": "gray.png",
+        "subtype": "skirt",
+        "subtypeLabel": "Skirt",
+        "path": "assets/characters/female/idle/legs/skirt/gray.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/legs/skirt/gray.png",
+          "walk": "assets/characters/female/walk/legs/skirt/gray.png",
+          "run": "assets/characters/female/idle/legs/skirt/gray.png"
+        }
+      },
+      {
+        "id": "skirt_green",
+        "label": "Green (Skirt)",
+        "file": "green.png",
+        "subtype": "skirt",
+        "subtypeLabel": "Skirt",
+        "path": "assets/characters/female/idle/legs/skirt/green.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/legs/skirt/green.png",
+          "walk": "assets/characters/female/walk/legs/skirt/green.png",
+          "run": "assets/characters/female/idle/legs/skirt/green.png"
+        }
+      },
+      {
+        "id": "skirt_navy",
+        "label": "Navy (Skirt)",
+        "file": "navy.png",
+        "subtype": "skirt",
+        "subtypeLabel": "Skirt",
+        "path": "assets/characters/female/idle/legs/skirt/navy.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/legs/skirt/navy.png",
+          "walk": "assets/characters/female/walk/legs/skirt/navy.png",
+          "run": "assets/characters/female/idle/legs/skirt/navy.png"
+        }
+      },
+      {
+        "id": "skirt_red",
+        "label": "Red (Skirt)",
+        "file": "red.png",
+        "subtype": "skirt",
+        "subtypeLabel": "Skirt",
+        "path": "assets/characters/female/idle/legs/skirt/red.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/legs/skirt/red.png",
+          "walk": "assets/characters/female/walk/legs/skirt/red.png",
+          "run": "assets/characters/female/idle/legs/skirt/red.png"
+        }
+      },
+      {
+        "id": "skirt_white",
+        "label": "White (Skirt)",
+        "file": "white.png",
+        "subtype": "skirt",
+        "subtypeLabel": "Skirt",
+        "path": "assets/characters/female/idle/legs/skirt/white.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/legs/skirt/white.png",
+          "walk": "assets/characters/female/walk/legs/skirt/white.png",
+          "run": "assets/characters/female/idle/legs/skirt/white.png"
+        }
+      }
+    ],
+    "feet": [
+      {
+        "id": "boots_black",
+        "label": "Black (Boots)",
+        "file": "black.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/female/idle/feet/boots/black.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/feet/boots/black.png",
+          "walk": "assets/characters/female/walk/feet/boots/black.png",
+          "run": "assets/characters/female/run/feet/boots/black.png"
+        }
+      },
+      {
+        "id": "socks_black",
+        "label": "Black (Socks)",
+        "file": "black.png",
+        "subtype": "socks",
+        "subtypeLabel": "Socks",
+        "path": "assets/characters/female/idle/feet/socks/black.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/feet/socks/black.png",
+          "walk": "assets/characters/female/walk/feet/socks/black.png",
+          "run": "assets/characters/female/run/feet/socks/black.png"
+        }
+      },
+      {
+        "id": "boots_blue",
+        "label": "Blue (Boots)",
+        "file": "blue.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/female/idle/feet/boots/blue.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/feet/boots/blue.png",
+          "walk": "assets/characters/female/walk/feet/boots/blue.png",
+          "run": "assets/characters/female/run/feet/boots/blue.png"
+        }
+      },
+      {
+        "id": "socks_blue",
+        "label": "Blue (Socks)",
+        "file": "blue.png",
+        "subtype": "socks",
+        "subtypeLabel": "Socks",
+        "path": "assets/characters/female/idle/feet/socks/blue.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/feet/socks/blue.png",
+          "walk": "assets/characters/female/walk/feet/socks/blue.png",
+          "run": "assets/characters/female/run/feet/socks/blue.png"
+        }
+      },
+      {
+        "id": "boots_green",
+        "label": "Green (Boots)",
+        "file": "green.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/female/idle/feet/boots/green.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/feet/boots/green.png",
+          "walk": "assets/characters/female/walk/feet/boots/green.png",
+          "run": "assets/characters/female/run/feet/boots/green.png"
+        }
+      },
+      {
+        "id": "socks_green",
+        "label": "Green (Socks)",
+        "file": "green.png",
+        "subtype": "socks",
+        "subtypeLabel": "Socks",
+        "path": "assets/characters/female/idle/feet/socks/green.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/feet/socks/green.png",
+          "walk": "assets/characters/female/walk/feet/socks/green.png",
+          "run": "assets/characters/female/run/feet/socks/green.png"
+        }
+      },
+      {
+        "id": "boots_red",
+        "label": "Red (Boots)",
+        "file": "red.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/female/idle/feet/boots/red.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/feet/boots/red.png",
+          "walk": "assets/characters/female/walk/feet/boots/red.png",
+          "run": "assets/characters/female/run/feet/boots/red.png"
+        }
+      },
+      {
+        "id": "socks_red",
+        "label": "Red (Socks)",
+        "file": "red.png",
+        "subtype": "socks",
+        "subtypeLabel": "Socks",
+        "path": "assets/characters/female/idle/feet/socks/red.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/feet/socks/red.png",
+          "walk": "assets/characters/female/walk/feet/socks/red.png",
+          "run": "assets/characters/female/run/feet/socks/red.png"
+        }
+      },
+      {
+        "id": "boots_teal",
+        "label": "Teal (Boots)",
+        "file": "teal.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/female/idle/feet/boots/teal.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/feet/boots/teal.png",
+          "walk": "assets/characters/female/walk/feet/boots/teal.png",
+          "run": "assets/characters/female/run/feet/boots/teal.png"
+        }
+      },
+      {
+        "id": "boots_white",
+        "label": "White (Boots)",
+        "file": "white.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/female/idle/feet/boots/white.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/feet/boots/white.png",
+          "walk": "assets/characters/female/walk/feet/boots/white.png",
+          "run": "assets/characters/female/run/feet/boots/white.png"
+        }
+      },
+      {
+        "id": "socks_white",
+        "label": "White (Socks)",
+        "file": "white.png",
+        "subtype": "socks",
+        "subtypeLabel": "Socks",
+        "path": "assets/characters/female/idle/feet/socks/white.png",
+        "paths": {
+          "idle": "assets/characters/female/idle/feet/socks/white.png",
+          "walk": "assets/characters/female/walk/feet/socks/white.png",
+          "run": "assets/characters/female/run/feet/socks/white.png"
+        }
+      }
+    ]
+  },
+  "male": {
+    "base": [
+      {
+        "id": "light",
+        "label": "Light",
+        "file": "light.png",
+        "subtype": null,
+        "subtypeLabel": null,
+        "path": "assets/characters/male/idle/base/light.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/base/light.png",
+          "walk": "assets/characters/male/walk/base/light.png",
+          "run": "assets/characters/male/run/base/light.png"
+        }
+      }
+    ],
+    "head": [
+      {
+        "id": "light",
+        "label": "Light",
+        "file": "light.png",
+        "subtype": null,
+        "subtypeLabel": null,
+        "path": "assets/characters/male/idle/head/light.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/head/light.png",
+          "walk": "assets/characters/male/walk/head/light.png",
+          "run": "assets/characters/male/run/head/light.png"
+        }
+      }
+    ],
+    "eyes": [
+      {
+        "id": "light",
+        "label": "Light",
+        "file": "light.png",
+        "subtype": null,
+        "subtypeLabel": null,
+        "path": "assets/characters/male/idle/eyes/light.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/eyes/light.png",
+          "walk": "assets/characters/male/walk/eyes/light.png",
+          "run": "assets/characters/male/run/eyes/light.png"
+        }
+      }
+    ],
+    "hair": [
+      {
+        "id": "dreadlocks_black",
+        "label": "Black (Dreadlocks)",
+        "file": "black.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/male/idle/hair/dreadlocks/black.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/dreadlocks/black.png",
+          "walk": "assets/characters/male/walk/hair/dreadlocks/black.png",
+          "run": "assets/characters/male/run/hair/dreadlocks/black.png"
+        }
+      },
+      {
+        "id": "idol_black",
+        "label": "Black (Idol)",
+        "file": "black.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/male/idle/hair/idol/black.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/idol/black.png",
+          "walk": "assets/characters/male/walk/hair/idol/black.png",
+          "run": "assets/characters/male/run/hair/idol/black.png"
+        }
+      },
+      {
+        "id": "long_black",
+        "label": "Black (Long)",
+        "file": "black.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/male/idle/hair/long/black.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/long/black.png",
+          "walk": "assets/characters/male/walk/hair/long/black.png",
+          "run": "assets/characters/male/run/hair/long/black.png"
+        }
+      },
+      {
+        "id": "dreadlocks_blonde",
+        "label": "Blonde (Dreadlocks)",
+        "file": "blonde.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/male/idle/hair/dreadlocks/blonde.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/dreadlocks/blonde.png",
+          "walk": "assets/characters/male/walk/hair/dreadlocks/blonde.png",
+          "run": "assets/characters/male/run/hair/dreadlocks/blonde.png"
+        }
+      },
+      {
+        "id": "idol_blonde",
+        "label": "Blonde (Idol)",
+        "file": "blonde.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/male/idle/hair/idol/blonde.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/idol/blonde.png",
+          "walk": "assets/characters/male/walk/hair/idol/blonde.png",
+          "run": "assets/characters/male/run/hair/idol/blonde.png"
+        }
+      },
+      {
+        "id": "long_blonde",
+        "label": "Blonde (Long)",
+        "file": "blonde.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/male/idle/hair/long/blonde.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/long/blonde.png",
+          "walk": "assets/characters/male/walk/hair/long/blonde.png",
+          "run": "assets/characters/male/run/hair/long/blonde.png"
+        }
+      },
+      {
+        "id": "dreadlocks_blue",
+        "label": "Blue (Dreadlocks)",
+        "file": "blue.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/male/idle/hair/dreadlocks/blue.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/dreadlocks/blue.png",
+          "walk": "assets/characters/male/walk/hair/dreadlocks/blue.png",
+          "run": "assets/characters/male/run/hair/dreadlocks/blue.png"
+        }
+      },
+      {
+        "id": "idol_blue",
+        "label": "Blue (Idol)",
+        "file": "blue.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/male/idle/hair/idol/blue.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/idol/blue.png",
+          "walk": "assets/characters/male/walk/hair/idol/blue.png",
+          "run": "assets/characters/male/run/hair/idol/blue.png"
+        }
+      },
+      {
+        "id": "long_blue",
+        "label": "Blue (Long)",
+        "file": "blue.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/male/idle/hair/long/blue.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/long/blue.png",
+          "walk": "assets/characters/male/walk/hair/long/blue.png",
+          "run": "assets/characters/male/run/hair/long/blue.png"
+        }
+      },
+      {
+        "id": "dreadlocks_brown",
+        "label": "Brown (Dreadlocks)",
+        "file": "brown.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/male/idle/hair/dreadlocks/brown.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/dreadlocks/brown.png",
+          "walk": "assets/characters/male/walk/hair/dreadlocks/brown.png",
+          "run": "assets/characters/male/run/hair/dreadlocks/brown.png"
+        }
+      },
+      {
+        "id": "idol_brown",
+        "label": "Brown (Idol)",
+        "file": "brown.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/male/idle/hair/idol/brown.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/idol/brown.png",
+          "walk": "assets/characters/male/walk/hair/idol/brown.png",
+          "run": "assets/characters/male/run/hair/idol/brown.png"
+        }
+      },
+      {
+        "id": "long_brown",
+        "label": "Brown (Long)",
+        "file": "brown.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/male/idle/hair/long/brown.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/long/brown.png",
+          "walk": "assets/characters/male/walk/hair/long/brown.png",
+          "run": "assets/characters/male/run/hair/long/brown.png"
+        }
+      },
+      {
+        "id": "dreadlocks_green",
+        "label": "Green (Dreadlocks)",
+        "file": "green.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/male/idle/hair/dreadlocks/green.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/dreadlocks/green.png",
+          "walk": "assets/characters/male/walk/hair/dreadlocks/green.png",
+          "run": "assets/characters/male/run/hair/dreadlocks/green.png"
+        }
+      },
+      {
+        "id": "idol_green",
+        "label": "Green (Idol)",
+        "file": "green.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/male/idle/hair/idol/green.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/idol/green.png",
+          "walk": "assets/characters/male/walk/hair/idol/green.png",
+          "run": "assets/characters/male/run/hair/idol/green.png"
+        }
+      },
+      {
+        "id": "long_green",
+        "label": "Green (Long)",
+        "file": "green.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/male/idle/hair/long/green.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/long/green.png",
+          "walk": "assets/characters/male/walk/hair/long/green.png",
+          "run": "assets/characters/male/run/hair/long/green.png"
+        }
+      },
+      {
+        "id": "dreadlocks_navy",
+        "label": "Navy (Dreadlocks)",
+        "file": "navy.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/male/idle/hair/dreadlocks/navy.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/dreadlocks/navy.png",
+          "walk": "assets/characters/male/walk/hair/dreadlocks/navy.png",
+          "run": "assets/characters/male/run/hair/dreadlocks/navy.png"
+        }
+      },
+      {
+        "id": "long_orange",
+        "label": "Orange (Long)",
+        "file": "orange.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/male/idle/hair/long/orange.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/long/orange.png",
+          "walk": "assets/characters/male/walk/hair/long/orange.png",
+          "run": "assets/characters/male/run/hair/long/orange.png"
+        }
+      },
+      {
+        "id": "dreadlocks_pink",
+        "label": "Pink (Dreadlocks)",
+        "file": "pink.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/male/idle/hair/dreadlocks/pink.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/dreadlocks/pink.png",
+          "walk": "assets/characters/male/walk/hair/dreadlocks/pink.png",
+          "run": "assets/characters/male/run/hair/dreadlocks/pink.png"
+        }
+      },
+      {
+        "id": "idol_pink",
+        "label": "Pink (Idol)",
+        "file": "pink.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/male/idle/hair/idol/pink.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/idol/pink.png",
+          "walk": "assets/characters/male/walk/hair/idol/pink.png",
+          "run": "assets/characters/male/run/hair/idol/pink.png"
+        }
+      },
+      {
+        "id": "long_pink",
+        "label": "Pink (Long)",
+        "file": "pink.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/male/idle/hair/long/pink.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/long/pink.png",
+          "walk": "assets/characters/male/walk/hair/long/pink.png",
+          "run": "assets/characters/male/run/hair/long/pink.png"
+        }
+      },
+      {
+        "id": "dreadlocks_purple",
+        "label": "Purple (Dreadlocks)",
+        "file": "purple.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/male/idle/hair/dreadlocks/purple.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/dreadlocks/purple.png",
+          "walk": "assets/characters/male/walk/hair/dreadlocks/purple.png",
+          "run": "assets/characters/male/run/hair/dreadlocks/purple.png"
+        }
+      },
+      {
+        "id": "idol_purple",
+        "label": "Purple (Idol)",
+        "file": "purple.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/male/idle/hair/idol/purple.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/idol/purple.png",
+          "walk": "assets/characters/male/walk/hair/idol/purple.png",
+          "run": "assets/characters/male/run/hair/idol/purple.png"
+        }
+      },
+      {
+        "id": "long_purple",
+        "label": "Purple (Long)",
+        "file": "purple.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/male/idle/hair/long/purple.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/long/purple.png",
+          "walk": "assets/characters/male/walk/hair/long/purple.png",
+          "run": "assets/characters/male/run/hair/long/purple.png"
+        }
+      },
+      {
+        "id": "dreadlocks_red",
+        "label": "Red (Dreadlocks)",
+        "file": "red.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/male/idle/hair/dreadlocks/red.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/dreadlocks/red.png",
+          "walk": "assets/characters/male/walk/hair/dreadlocks/red.png",
+          "run": "assets/characters/male/run/hair/dreadlocks/red.png"
+        }
+      },
+      {
+        "id": "long_red",
+        "label": "Red (Long)",
+        "file": "red.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/male/idle/hair/long/red.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/long/red.png",
+          "walk": "assets/characters/male/walk/hair/long/red.png",
+          "run": "assets/characters/male/run/hair/long/red.png"
+        }
+      },
+      {
+        "id": "dreadlocks_white",
+        "label": "White (Dreadlocks)",
+        "file": "white.png",
+        "subtype": "dreadlocks",
+        "subtypeLabel": "Dreadlocks",
+        "path": "assets/characters/male/idle/hair/dreadlocks/white.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/dreadlocks/white.png",
+          "walk": "assets/characters/male/walk/hair/dreadlocks/white.png",
+          "run": "assets/characters/male/run/hair/dreadlocks/white.png"
+        }
+      },
+      {
+        "id": "idol_white",
+        "label": "White (Idol)",
+        "file": "white.png",
+        "subtype": "idol",
+        "subtypeLabel": "Idol",
+        "path": "assets/characters/male/idle/hair/idol/white.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/idol/white.png",
+          "walk": "assets/characters/male/walk/hair/idol/white.png",
+          "run": "assets/characters/male/run/hair/idol/white.png"
+        }
+      },
+      {
+        "id": "long_white",
+        "label": "White (Long)",
+        "file": "white.png",
+        "subtype": "long",
+        "subtypeLabel": "Long",
+        "path": "assets/characters/male/idle/hair/long/white.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/hair/long/white.png",
+          "walk": "assets/characters/male/walk/hair/long/white.png",
+          "run": "assets/characters/male/run/hair/long/white.png"
+        }
+      }
+    ],
+    "torso": [
+      {
+        "id": "shortsleeve_blue",
+        "label": "Blue (Shortsleeve)",
+        "file": "blue.png",
+        "subtype": "shortsleeve",
+        "subtypeLabel": "Shortsleeve",
+        "path": "assets/characters/male/idle/torso/shortsleeve/blue.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/torso/shortsleeve/blue.png",
+          "walk": "assets/characters/male/walk/torso/shortsleeve/blue.png",
+          "run": "assets/characters/male/run/torso/shortsleeve/blue.png"
+        }
+      },
+      {
+        "id": "shortsleeve_bluegray",
+        "label": "Bluegray (Shortsleeve)",
+        "file": "bluegray.png",
+        "subtype": "shortsleeve",
+        "subtypeLabel": "Shortsleeve",
+        "path": "assets/characters/male/idle/torso/shortsleeve/bluegray.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/torso/shortsleeve/bluegray.png",
+          "walk": "assets/characters/male/walk/torso/shortsleeve/bluegray.png",
+          "run": "assets/characters/male/run/torso/shortsleeve/bluegray.png"
+        }
+      },
+      {
+        "id": "shortsleeve_green",
+        "label": "Green (Shortsleeve)",
+        "file": "green.png",
+        "subtype": "shortsleeve",
+        "subtypeLabel": "Shortsleeve",
+        "path": "assets/characters/male/idle/torso/shortsleeve/green.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/torso/shortsleeve/green.png",
+          "walk": "assets/characters/male/walk/torso/shortsleeve/green.png",
+          "run": "assets/characters/male/run/torso/shortsleeve/green.png"
+        }
+      },
+      {
+        "id": "shortsleeve_orange",
+        "label": "Orange (Shortsleeve)",
+        "file": "orange.png",
+        "subtype": "shortsleeve",
+        "subtypeLabel": "Shortsleeve",
+        "path": "assets/characters/male/idle/torso/shortsleeve/orange.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/torso/shortsleeve/orange.png",
+          "walk": "assets/characters/male/walk/torso/shortsleeve/orange.png",
+          "run": "assets/characters/male/run/torso/shortsleeve/orange.png"
+        }
+      },
+      {
+        "id": "shortsleeve_pink",
+        "label": "Pink (Shortsleeve)",
+        "file": "pink.png",
+        "subtype": "shortsleeve",
+        "subtypeLabel": "Shortsleeve",
+        "path": "assets/characters/male/idle/torso/shortsleeve/pink.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/torso/shortsleeve/pink.png",
+          "walk": "assets/characters/male/walk/torso/shortsleeve/pink.png",
+          "run": "assets/characters/male/run/torso/shortsleeve/pink.png"
+        }
+      },
+      {
+        "id": "shortsleeve_purple",
+        "label": "Purple (Shortsleeve)",
+        "file": "purple.png",
+        "subtype": "shortsleeve",
+        "subtypeLabel": "Shortsleeve",
+        "path": "assets/characters/male/idle/torso/shortsleeve/purple.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/torso/shortsleeve/purple.png",
+          "walk": "assets/characters/male/walk/torso/shortsleeve/purple.png",
+          "run": "assets/characters/male/run/torso/shortsleeve/purple.png"
+        }
+      },
+      {
+        "id": "shortsleeve_red",
+        "label": "Red (Shortsleeve)",
+        "file": "red.png",
+        "subtype": "shortsleeve",
+        "subtypeLabel": "Shortsleeve",
+        "path": "assets/characters/male/idle/torso/shortsleeve/red.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/torso/shortsleeve/red.png",
+          "walk": "assets/characters/male/walk/torso/shortsleeve/red.png",
+          "run": "assets/characters/male/run/torso/shortsleeve/red.png"
+        }
+      },
+      {
+        "id": "shortsleeve_white",
+        "label": "White (Shortsleeve)",
+        "file": "white.png",
+        "subtype": "shortsleeve",
+        "subtypeLabel": "Shortsleeve",
+        "path": "assets/characters/male/idle/torso/shortsleeve/white.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/torso/shortsleeve/white.png",
+          "walk": "assets/characters/male/walk/torso/shortsleeve/white.png",
+          "run": "assets/characters/male/run/torso/shortsleeve/white.png"
+        }
+      },
+      {
+        "id": "shortsleeve_yellow",
+        "label": "Yellow (Shortsleeve)",
+        "file": "yellow.png",
+        "subtype": "shortsleeve",
+        "subtypeLabel": "Shortsleeve",
+        "path": "assets/characters/male/idle/torso/shortsleeve/yellow.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/torso/shortsleeve/yellow.png",
+          "walk": "assets/characters/male/walk/torso/shortsleeve/yellow.png",
+          "run": "assets/characters/male/run/torso/shortsleeve/yellow.png"
+        }
+      }
+    ],
+    "legs": [
+      {
+        "id": "pants_black",
+        "label": "Black (Pants)",
+        "file": "black.png",
+        "subtype": "pants",
+        "subtypeLabel": "Pants",
+        "path": "assets/characters/male/idle/legs/pants/black.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/legs/pants/black.png",
+          "walk": "assets/characters/male/walk/legs/pants/black.png",
+          "run": "assets/characters/male/run/legs/pants/black.png"
+        }
+      },
+      {
+        "id": "pants_bluegray",
+        "label": "Bluegray (Pants)",
+        "file": "bluegray.png",
+        "subtype": "pants",
+        "subtypeLabel": "Pants",
+        "path": "assets/characters/male/idle/legs/pants/bluegray.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/legs/pants/bluegray.png",
+          "walk": "assets/characters/male/walk/legs/pants/bluegray.png",
+          "run": "assets/characters/male/run/legs/pants/bluegray.png"
+        }
+      },
+      {
+        "id": "pants_brown",
+        "label": "Brown (Pants)",
+        "file": "brown.png",
+        "subtype": "pants",
+        "subtypeLabel": "Pants",
+        "path": "assets/characters/male/idle/legs/pants/brown.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/legs/pants/brown.png",
+          "walk": "assets/characters/male/walk/legs/pants/brown.png",
+          "run": "assets/characters/male/run/legs/pants/brown.png"
+        }
+      },
+      {
+        "id": "pants_green",
+        "label": "Green (Pants)",
+        "file": "green.png",
+        "subtype": "pants",
+        "subtypeLabel": "Pants",
+        "path": "assets/characters/male/idle/legs/pants/green.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/legs/pants/green.png",
+          "walk": "assets/characters/male/walk/legs/pants/green.png",
+          "run": "assets/characters/male/run/legs/pants/green.png"
+        }
+      },
+      {
+        "id": "pants_navy",
+        "label": "Navy (Pants)",
+        "file": "navy.png",
+        "subtype": "pants",
+        "subtypeLabel": "Pants",
+        "path": "assets/characters/male/idle/legs/pants/navy.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/legs/pants/navy.png",
+          "walk": "assets/characters/male/walk/legs/pants/navy.png",
+          "run": "assets/characters/male/run/legs/pants/navy.png"
+        }
+      },
+      {
+        "id": "pants_red",
+        "label": "Red (Pants)",
+        "file": "red.png",
+        "subtype": "pants",
+        "subtypeLabel": "Pants",
+        "path": "assets/characters/male/idle/legs/pants/red.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/legs/pants/red.png",
+          "walk": "assets/characters/male/walk/legs/pants/red.png",
+          "run": "assets/characters/male/run/legs/pants/red.png"
+        }
+      },
+      {
+        "id": "pants_white",
+        "label": "White (Pants)",
+        "file": "white.png",
+        "subtype": "pants",
+        "subtypeLabel": "Pants",
+        "path": "assets/characters/male/idle/legs/pants/white.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/legs/pants/white.png",
+          "walk": "assets/characters/male/walk/legs/pants/white.png",
+          "run": "assets/characters/male/run/legs/pants/white.png"
+        }
+      }
+    ],
+    "feet": [
+      {
+        "id": "boots_black",
+        "label": "Black (Boots)",
+        "file": "black.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/male/idle/feet/boots/black.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/boots/black.png",
+          "walk": "assets/characters/male/walk/feet/boots/black.png",
+          "run": "assets/characters/male/run/feet/boots/black.png"
+        }
+      },
+      {
+        "id": "socks_black",
+        "label": "Black (Socks)",
+        "file": "black.png",
+        "subtype": "socks",
+        "subtypeLabel": "Socks",
+        "path": "assets/characters/male/idle/feet/socks/black.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/socks/black.png",
+          "walk": "assets/characters/male/walk/feet/socks/black.png",
+          "run": "assets/characters/male/run/feet/socks/black.png"
+        }
+      },
+      {
+        "id": "boots_blue",
+        "label": "Blue (Boots)",
+        "file": "blue.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/male/idle/feet/boots/blue.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/boots/blue.png",
+          "walk": "assets/characters/male/walk/feet/boots/blue.png",
+          "run": "assets/characters/male/run/feet/boots/blue.png"
+        }
+      },
+      {
+        "id": "shoes_blue",
+        "label": "Blue (Shoes)",
+        "file": "blue.png",
+        "subtype": "shoes",
+        "subtypeLabel": "Shoes",
+        "path": "assets/characters/male/idle/feet/shoes/blue.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/shoes/blue.png",
+          "walk": "assets/characters/male/walk/feet/shoes/blue.png",
+          "run": "assets/characters/male/run/feet/shoes/blue.png"
+        }
+      },
+      {
+        "id": "socks_blue",
+        "label": "Blue (Socks)",
+        "file": "blue.png",
+        "subtype": "socks",
+        "subtypeLabel": "Socks",
+        "path": "assets/characters/male/idle/feet/socks/blue.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/socks/blue.png",
+          "walk": "assets/characters/male/walk/feet/socks/blue.png",
+          "run": "assets/characters/male/run/feet/socks/blue.png"
+        }
+      },
+      {
+        "id": "shoes_brown",
+        "label": "Brown (Shoes)",
+        "file": "brown.png",
+        "subtype": "shoes",
+        "subtypeLabel": "Shoes",
+        "path": "assets/characters/male/idle/feet/shoes/brown.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/shoes/brown.png",
+          "walk": "assets/characters/male/walk/feet/shoes/brown.png",
+          "run": "assets/characters/male/run/feet/shoes/brown.png"
+        }
+      },
+      {
+        "id": "boots_green",
+        "label": "Green (Boots)",
+        "file": "green.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/male/idle/feet/boots/green.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/boots/green.png",
+          "walk": "assets/characters/male/walk/feet/boots/green.png",
+          "run": "assets/characters/male/run/feet/boots/green.png"
+        }
+      },
+      {
+        "id": "shoes_green",
+        "label": "Green (Shoes)",
+        "file": "green.png",
+        "subtype": "shoes",
+        "subtypeLabel": "Shoes",
+        "path": "assets/characters/male/idle/feet/shoes/green.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/shoes/green.png",
+          "walk": "assets/characters/male/walk/feet/shoes/green.png",
+          "run": "assets/characters/male/run/feet/shoes/green.png"
+        }
+      },
+      {
+        "id": "socks_green",
+        "label": "Green (Socks)",
+        "file": "green.png",
+        "subtype": "socks",
+        "subtypeLabel": "Socks",
+        "path": "assets/characters/male/idle/feet/socks/green.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/socks/green.png",
+          "walk": "assets/characters/male/walk/feet/socks/green.png",
+          "run": "assets/characters/male/run/feet/socks/green.png"
+        }
+      },
+      {
+        "id": "boots_red",
+        "label": "Red (Boots)",
+        "file": "red.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/male/idle/feet/boots/red.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/boots/red.png",
+          "walk": "assets/characters/male/walk/feet/boots/red.png",
+          "run": "assets/characters/male/run/feet/boots/red.png"
+        }
+      },
+      {
+        "id": "shoes_red",
+        "label": "Red (Shoes)",
+        "file": "red.png",
+        "subtype": "shoes",
+        "subtypeLabel": "Shoes",
+        "path": "assets/characters/male/idle/feet/shoes/red.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/shoes/red.png",
+          "walk": "assets/characters/male/walk/feet/shoes/red.png",
+          "run": "assets/characters/male/run/feet/shoes/red.png"
+        }
+      },
+      {
+        "id": "socks_red",
+        "label": "Red (Socks)",
+        "file": "red.png",
+        "subtype": "socks",
+        "subtypeLabel": "Socks",
+        "path": "assets/characters/male/idle/feet/socks/red.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/socks/red.png",
+          "walk": "assets/characters/male/walk/feet/socks/red.png",
+          "run": "assets/characters/male/run/feet/socks/red.png"
+        }
+      },
+      {
+        "id": "boots_teal",
+        "label": "Teal (Boots)",
+        "file": "teal.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/male/idle/feet/boots/teal.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/boots/teal.png",
+          "walk": "assets/characters/male/walk/feet/boots/teal.png",
+          "run": "assets/characters/male/run/feet/boots/teal.png"
+        }
+      },
+      {
+        "id": "boots_white",
+        "label": "White (Boots)",
+        "file": "white.png",
+        "subtype": "boots",
+        "subtypeLabel": "Boots",
+        "path": "assets/characters/male/idle/feet/boots/white.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/boots/white.png",
+          "walk": "assets/characters/male/walk/feet/boots/white.png",
+          "run": "assets/characters/male/run/feet/boots/white.png"
+        }
+      },
+      {
+        "id": "shoes_white",
+        "label": "White (Shoes)",
+        "file": "white.png",
+        "subtype": "shoes",
+        "subtypeLabel": "Shoes",
+        "path": "assets/characters/male/idle/feet/shoes/white.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/shoes/white.png",
+          "walk": "assets/characters/male/walk/feet/shoes/white.png",
+          "run": "assets/characters/male/run/feet/shoes/white.png"
+        }
+      },
+      {
+        "id": "socks_white",
+        "label": "White (Socks)",
+        "file": "white.png",
+        "subtype": "socks",
+        "subtypeLabel": "Socks",
+        "path": "assets/characters/male/idle/feet/socks/white.png",
+        "paths": {
+          "idle": "assets/characters/male/idle/feet/socks/white.png",
+          "walk": "assets/characters/male/walk/feet/socks/white.png",
+          "run": "assets/characters/male/run/feet/socks/white.png"
+        }
+      }
+    ]
+  }
+}

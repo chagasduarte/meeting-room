@@ -1,0 +1,332 @@
+.login-screen {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle, #2c3e50 0%, #000000 100%);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  box-sizing: border-box;
+  font-family: 'Press Start 2P', cursive;
+  color: #fff;
+  overflow-y: auto;
+}
+
+.creator-container {
+  max-width: 860px;
+  margin: 1.5rem auto;
+  padding: 2rem;
+  background: #1e1e24;
+  border-radius: 12px;
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.creator-container h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+  color: #f1c40f;
+  text-shadow: 3px 3px #000;
+}
+
+.loading-state,
+.error-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  gap: 1rem;
+  color: #9ca3af;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid rgba(255, 255, 255, 0.1);
+  border-top-color: #6366f1;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.btn-retry {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.creator-body {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.preview-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: sticky;
+  top: 0;
+}
+
+.preview-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.phaser-canvas {
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle at 50% 60%, #34344a 0%, #23232c 70%);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #4f46e5;
+  box-shadow: 0 4px 18px rgba(79, 70, 229, 0.3);
+}
+
+.phaser-canvas canvas {
+  display: block;
+  image-rendering: pixelated;
+}
+
+.preview-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-secondary {
+  background: #374151;
+  color: #fff;
+  border: 1px solid #4b5563;
+  padding: 7px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background 0.2s;
+}
+
+.btn-secondary:hover {
+  background: #4b5563;
+}
+
+.customizer-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: min(520px, calc(100vh - 150px));
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.customizer-controls::-webkit-scrollbar { width: 6px; }
+.customizer-controls::-webkit-scrollbar-thumb { background: #4b5563; border-radius: 3px; }
+
+.gender-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #374151;
+}
+
+.layer-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.gender-toggle {
+  display: flex;
+  gap: 8px;
+}
+
+.gender-toggle button {
+  background: #374151;
+  color: #d1d5db;
+  border: 1px solid #4b5563;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.gender-toggle button:hover { background: #4b5563; }
+
+.gender-toggle button.active {
+  background: #4f46e5;
+  color: #fff;
+  border-color: #6366f1;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.4);
+}
+
+.layer-item {
+  background: #26262e;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.layer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.layer-name {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.selected-label {
+  font-size: 12px;
+  color: #a5b4fc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.btn-arrow {
+  background: #374151;
+  color: white;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background 0.15s;
+}
+
+.btn-arrow:hover { background: #4f46e5; }
+
+.stepper-counter {
+  min-width: 34px;
+  text-align: center;
+  font-size: 12px;
+  color: #9ca3af;
+  font-variant-numeric: tabular-nums;
+}
+
+.option-buttons-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.btn-option {
+  background: #374151;
+  color: #d1d5db;
+  border: 1px solid transparent;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn-option:hover { background: #4b5563; color: #fff; }
+
+.btn-option.active {
+  background: #4f46e5;
+  color: #fff;
+  border-color: #818cf8;
+  font-weight: 600;
+}
+
+.enter-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #374151;
+}
+
+.field-label {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.enter-section input {
+  padding: 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #4b5563;
+  background: #111827;
+  color: white;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.enter-section input:focus { border-color: #6366f1; }
+
+.enter-error {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: #fca5a5;
+  font-size: 13px;
+  text-align: center;
+}
+
+.enter-error p { margin: 0; line-height: 1.4; }
+
+.btn-start {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn-start:hover:not(:disabled) { background: #059669; }
+.btn-start:active:not(:disabled) { transform: scale(0.98); }
+
+.btn-start:disabled {
+  background: #4b5563;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@media (max-width: 720px) {
+  .creator-container { padding: 1.25rem; margin: 0.5rem auto; }
+  .creator-body { grid-template-columns: 1fr; }
+  .preview-panel { position: static; }
+  .customizer-controls { max-height: none; overflow: visible; padding-right: 0; }
+}
