@@ -1,28 +1,17 @@
+# Stack de produção (servidor pessoal, rede local). Uso em ~/apps/meeting-room:
+#   copie só este arquivo + um .env (veja .env.example) e rode:  docker compose up -d
+# A imagem vem do GHCR (publicada pelo GitHub Actions); o Watchtower que já roda no
+# servidor (--label-enable) a atualiza pela label. A porta abaixo é a que o túnel da
+# Cloudflare deve apontar (http://localhost:PORT). Rode UMA instância: o estado do jogo
+# fica em memória.
 services:
   app:
-    build:
-      context: .
-      args:
-        VITE_LIVEKIT_URL: ${LIVEKIT_URL}
+    image: ghcr.io/chagasduarte/meeting-room:latest
+    container_name: meeting-room
     restart: unless-stopped
-    env_file: .env
-    expose:
-      - "3000"
-
-  caddy:
-    image: caddy:2-alpine
-    restart: unless-stopped
-    depends_on: [app]
-    ports:
-      - "80:80"
-      - "443:443"
+    ports: ["${PORT:-8081}:3000"]
     environment:
-      DOMAIN: ${DOMAIN}
-    volumes:
-      - ./Caddyfile:/etc/caddy/Caddyfile:ro
-      - caddy_data:/data
-      - caddy_config:/config
-
-volumes:
-  caddy_data:
-  caddy_config:
+      LIVEKIT_URL: ${LIVEKIT_URL:?defina LIVEKIT_URL}
+      LIVEKIT_API_KEY: ${LIVEKIT_API_KEY:?defina LIVEKIT_API_KEY}
+      LIVEKIT_API_SECRET: ${LIVEKIT_API_SECRET:?defina LIVEKIT_API_SECRET}
+    labels: ["com.centurylinklabs.watchtower.enable=true"]

@@ -21,13 +21,18 @@ cd ../web && npm install && cp .env.example .env.local && npm run dev   # http:/
 
 Ao alterar o engine, rode `npm run build` (ou `npm run dev`, em watch) em `engine/`.
 
-## Deploy (uma imagem Docker)
+## Deploy (uma imagem Docker + túnel da Cloudflare)
 
-O engine vira JavaScript dentro do build do front, e o backend serve esse build. Por isso uma única imagem e um único processo bastam, com o front e a API na mesma origem (sem CORS).
+O engine vira JavaScript dentro do build do front, e o backend serve esse build. Por isso uma única imagem e um único processo bastam, com front e API na mesma origem (sem CORS).
 
+**Publicação:** cada push na `main` roda o CI (`.github/workflows/ci-cd.yml`), que testa e publica `ghcr.io/chagasduarte/meeting-room:latest`.
+
+**No servidor** (mesmo padrão dos outros projetos):
 ```bash
-cp .env.example .env      # DOMAIN, LIVEKIT_URL, LIVEKIT_API_KEY, LIVEKIT_API_SECRET
-docker compose up -d --build
+mkdir -p ~/apps/meeting-room && cd ~/apps/meeting-room
+# copie docker-compose.yml e crie o .env a partir do .env.example
+docker login ghcr.io -u chagasduarte      # token com read:packages (o pacote nasce privado)
+docker compose up -d
+curl localhost:8081/api/health            # {"status":"ok",...}
 ```
-
-O `docker-compose.yml` sobe a aplicação e um Caddy na frente, que emite o HTTPS sozinho (necessário para microfone e compartilhamento de tela). O `DOMAIN` precisa apontar para o servidor, com as portas 80 e 443 abertas. O estado do jogo fica em memória, então rode **uma instância** só. Para usar apenas a imagem: `docker build -t meeting-room .` e `docker run -p 3000:3000 --env-file .env meeting-room`.
+Aponte o túnel da Cloudflare (Public Hostname) para `http://localhost:8081`. O HTTPS é da Cloudflare, o que libera microfone e tela compartilhada. O Watchtower atualiza a imagem sozinho. Para testar o build localmente: `docker build -t meeting-room .`.

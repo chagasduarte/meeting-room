@@ -18,7 +18,8 @@ RUN npm ci
 COPY web/ ./
 # Vazio = o front fala com a mesma origem em que é servido
 ARG VITE_SOCKET_URL=
-ARG VITE_LIVEKIT_URL
+# URL pública do LiveKit (não é segredo); troque com --build-arg se mudar de projeto
+ARG VITE_LIVEKIT_URL=wss://shroom-kt2956hu.livekit.cloud
 ENV VITE_SOCKET_URL=$VITE_SOCKET_URL VITE_LIVEKIT_URL=$VITE_LIVEKIT_URL
 RUN npm run build
 
