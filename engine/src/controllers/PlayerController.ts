@@ -15,6 +15,9 @@ export class PlayerController {
     private wasMoving = false;
     private lastAnimation = '';
     private disposed = false;
+    /** Direção vinda de controles de toque (-1..1 por eixo); soma-se ao teclado. */
+    private virtualDirection = { x: 0, y: 0 };
+    private virtualAttack = false;
 
     constructor(
         private scene: Phaser.Scene,
@@ -40,9 +43,15 @@ export class PlayerController {
             if (cursors.up.isDown || wasd.W.isDown) direction.y = -1;
             else if (cursors.down.isDown || wasd.S.isDown) direction.y = 1;
         }
+        // Controles de toque: só valem onde o teclado não decidiu o eixo.
+        const virtual = this.virtualDirection;
+        if (direction.x === 0 && virtual.x !== 0) direction.x = Math.sign(virtual.x);
+        if (direction.y === 0 && virtual.y !== 0) direction.y = Math.sign(virtual.y);
 
         this.movementSystem.move(this.player, direction, 200);
-        if (enabled && Phaser.Input.Keyboard.JustDown(this.attackKey)) this.combatSystem.attack(this.player);
+        const touchAttack = this.virtualAttack;
+        this.virtualAttack = false;
+        if ((enabled && Phaser.Input.Keyboard.JustDown(this.attackKey)) || touchAttack) this.combatSystem.attack(this.player);
 
         const body = this.player.body as Phaser.Physics.Arcade.Body;
         const isMoving = body.velocity.lengthSq() > 0;
@@ -54,6 +63,14 @@ export class PlayerController {
             this.lastAnimation = animation;
         }
         this.wasMoving = isMoving;
+    }
+
+    setVirtualInput(x: number, y: number): void {
+        this.virtualDirection = { x, y };
+    }
+
+    triggerAttack(): void {
+        this.virtualAttack = true;
     }
 
     dispose(): void {

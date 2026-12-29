@@ -136,6 +136,10 @@ export class PlayerSystem {
         this.player = undefined;
     }
 
+    setVirtualInput(x: number, y: number): void { this.controller?.setVirtualInput(x, y); }
+
+    triggerAttack(): void { this.controller?.triggerAttack(); }
+
     dispose(): void {
         if (this.disposed) return;
         this.disposed = true;

@@ -87,6 +87,10 @@ export class MainScene extends Phaser.Scene {
 
   placeBomb(): void { this.mapManager.placeBomb(); }
 
+  setMoveInput(x: number, y: number): void { this.playerSystem?.setVirtualInput(x, y); }
+
+  attack(): void { this.playerSystem?.triggerAttack(); }
+
   dispose(): void {
     if (this.disposed) return;
     this.disposed = true;
