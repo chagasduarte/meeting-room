@@ -86,6 +86,8 @@ export class LivekitClient implements VoiceAdapter, SessionMedia {
         this.registerEvents(room, generation);
         await room.connect(this.options.livekitUrl, token);
         if (generation !== this.generation) { await this.releaseRoom(room); return; }
+        // Safari/Chrome móveis só tocam áudio remoto após um gesto do usuário (o login conta).
+        await room.startAudio().catch(() => undefined);
         this.connectionState.set('connected');
       } catch (error) {
         if (generation !== this.generation) return;

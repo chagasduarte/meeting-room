@@ -45,3 +45,39 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
 .bomber-controls { position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%); z-index: 20; display: flex; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 12px; background: rgba(15, 23, 42, 0.94); font: 600 13px system-ui, sans-serif; max-width: calc(100% - 24px); text-align: center; }
 .bomber-controls button { background: #f59e0b; color: #111827; font-weight: 700; flex: none; }
 @media (max-width: 640px) { .bomber-controls { width: calc(100% - 24px); flex-wrap: wrap; justify-content: center; } }
+
+/* ---- Celular e tablet ---- */
+html, body { overscroll-behavior: none; }
+body { -webkit-text-size-adjust: 100%; }
+.game-root { height: 100dvh; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+#game-container canvas { touch-action: none; }
+
+.touch-controls { position: absolute; left: 0; right: 0; bottom: calc(env(safe-area-inset-bottom) + 18px); z-index: 30; display: flex; justify-content: space-between; align-items: flex-end; padding: 0 22px; pointer-events: none; }
+.joystick { position: relative; width: 132px; height: 132px; border-radius: 50%; background: rgba(15, 23, 42, 0.45); border: 2px solid rgba(255, 255, 255, 0.28); touch-action: none; pointer-events: all; user-select: none; -webkit-user-select: none; }
+.joystick-knob { position: absolute; top: 50%; left: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; background: rgba(248, 250, 252, 0.7); box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); pointer-events: none; }
+.btn-attack { width: 76px; height: 76px; border-radius: 50%; font-size: 30px; background: rgba(239, 68, 68, 0.7); border: 2px solid rgba(255, 255, 255, 0.35); pointer-events: all; touch-action: none; padding: 0; }
+.btn-attack:active { background: rgba(239, 68, 68, 0.95); transform: scale(0.94); }
+.bomber-controls { bottom: calc(env(safe-area-inset-bottom) + 170px); }
+
+@media (pointer: coarse) {
+  button { min-height: 44px; }
+  .hud { padding: 0 10px; top: calc(env(safe-area-inset-top) + 8px); }
+  .game-frame { border-radius: 0; box-shadow: none; }
+}
+
+@media (max-width: 640px) {
+  .hud { gap: 6px; }
+  .hud-left, .hud-right { gap: 6px; }
+  .room-badge { padding: 4px 10px; font-size: 12px; max-width: 34vw; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .game-frame { width: 100%; height: auto; aspect-ratio: 1 / 1; max-height: 100%; border-radius: 0; }
+  .notifications-container { top: 64px; right: 10px; left: 10px; }
+  .notification-card { min-width: 0; padding: 12px 14px; }
+  .video-window { width: min(92vw, 320px); }
+  .login { margin: 4vh 14px; max-width: none; }
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+  .game-frame { width: auto; height: 100%; aspect-ratio: 1 / 1; max-width: none; }
+  .touch-controls { bottom: calc(env(safe-area-inset-bottom) + 8px); }
+  .joystick { width: 108px; height: 108px; }
+}
